@@ -1,0 +1,50 @@
+[
+    {
+        "asset_id": "LAP001",
+        "name": "HP Laptop",
+        "category": "Laptop",
+        "purchase_date": "15-06-2025",
+        "condition": "Good",
+        "status": "Available"
+    },
+    {
+        "asset_id": "PRJ001",
+        "name": "Epson Projector",
+        "category": "Projector",
+        "purchase_date": "10-07-2025",
+        "condition": "Excellent",
+        "status": "Available"
+    },
+    {
+        "asset_id": "RTR001",
+        "name": "TP-Link Router",
+        "category": "Networking",
+        "purchase_date": "20-08-2025",
+        "condition": "Good",
+        "status": "Available"
+    },
+    {
+        "asset_id": "KIT001",
+        "name": "Electronics Lab Kit",
+        "category": "Lab Equipment",
+        "purchase_date": "05-09-2025",
+        "condition": "Good",
+        "status": "Available"
+    },
+    {
+        "asset_id": "MON001",
+        "name": "Dell Monitor",
+        "category": "Monitor",
+        "purchase_date": "12-10-2025",
+        "condition": "Excellent",
+        "status": "Available"
+    },
+    {
+        "asset_id": "CAM001",
+        "name": "Canon Camera",
+        "category": "Camera",
+        "purchase_date": "15-10-2025",
+        "condition": "Good",
+        "status": "Available"
+    }
+]
